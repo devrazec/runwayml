@@ -1,0 +1,27 @@
+{
+  "name": "runwayml",
+  "version": "1.0.0",
+  "description": "RunwayML is a Video/Images/Audio generation model",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/devrazec/runwayml.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/devrazec/runwayml/issues"
+  },
+  "homepage": "https://github.com/devrazec/runwayml#readme",
+  "dependencies": {
+    "@runwayml/sdk": "^3.14.3",
+    "dotenv": "^17.3.1",
+    "xlsx": "^0.18.5"
+  }
+}
