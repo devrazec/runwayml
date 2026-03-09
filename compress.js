@@ -6,11 +6,11 @@ import process from 'process';
 
 const execFileAsync = promisify(execFile);
 
-const inputDir = 'video/category';
-const outputDir = 'video/category/compressed';
+//const inputDir = 'video/category';
+//const outputDir = 'video/category/compressed';
 
-//const inputDir = 'video/tense';
-//const outputDir = 'video/tense/compressed';
+const inputDir = 'video/tense';
+const outputDir = 'video/tense/compressed';
 
 // Ensure output folder exists
 await fs.promises.mkdir(outputDir, { recursive: true });

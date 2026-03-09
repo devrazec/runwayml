@@ -11,11 +11,11 @@ const client = new RunwayML({
     apiKey: process.env.RUNWAYML_API_KEY,
 });
 
-const xlsxPath = 'xlsx/114_Category.xlsx';
-const outputDir = 'video/category';
+//const xlsxPath = 'xlsx/114_Category.xlsx';
+//const outputDir = 'video/category';
 
-//const xlsxPath = 'xlsx/14_Tense.xlsx';
-//const outputDir = 'video/tense';
+const xlsxPath = 'xlsx/14_Tense.xlsx';
+const outputDir = 'video/tense';
 
 // Ensure output folder exists
 await fs.promises.mkdir(outputDir, { recursive: true });
@@ -50,8 +50,8 @@ async function generateVideo() {
 
         try {
 
-            const imagePath = "image/category/" + row["image"];
-            //const imagePath = "image/tense/" + row["image"];
+            //const imagePath = "image/category/" + row["image"];
+            const imagePath = "image/tense/" + row["image"];
             const imageBuffer = await fs.promises.readFile(imagePath);
             const imageExt = path.extname(row["image"]).slice(1).toLowerCase();
             const mimeType = imageExt === 'jpg' ? 'image/jpeg' : `image/${imageExt}`;
